@@ -30,15 +30,6 @@ mkdocs.yml            Site configuration
 
 Weekly materials (slides, notes, labs) will be added as the course is developed.
 
-## Preview the site locally
-
-```bash
-pip install mkdocs-material
-mkdocs serve
-```
-
-Then open http://127.0.0.1:8000.
-
 ## License
 
 - **Course content** (text, slides, notes, figures): [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE-CONTENT). You may share and adapt it, including commercially, as long as you give credit.
