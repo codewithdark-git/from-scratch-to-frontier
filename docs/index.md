@@ -47,12 +47,14 @@ By the end of the course, students will be able to:
 
 ## Weekly session format (suggested)
 
-| Credit hours | Lecture (theory) | Lab (build) | Notes |
-|---|---|---|---|
-| 3 per week | 2 × 1 hr | 1 × 1 hr | Labs start in class and finish as homework |
-| 4 per week | 2 × 1.5 hr | 1 × 1 hr | The extra time goes to paper reading and project stand-ups |
+Each week is **one combined session** of 3 or 4 hours.
 
-Each week has:
+| Session length | Lecture (theory) | Break | Lab (build) | Activity and project time |
+|---|---|---|---|---|
+| 3 hours | 1.5 hr | 10 min | ~1 hr 20 min | Folded into the lab; labs finish as homework |
+| 4 hours | 1.5 hr | 10–15 min | 1.5 hr | ~45 min: in-class activity, paper discussion, project stand-ups |
+
+Each session covers:
 
 - **Lecture:** concepts, math, intuition
 - **From-scratch lab:** implement the core idea without high-level libraries
