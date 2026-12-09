@@ -1,0 +1,60 @@
+site_name: From Scratch to Frontier
+site_description: A 14-week on-campus course that takes students from Python to building and training LLMs from scratch.
+site_url: https://codewithdark-git.github.io/from-scratch-to-frontier/
+repo_url: https://github.com/codewithdark-git/from-scratch-to-frontier
+repo_name: from-scratch-to-frontier
+edit_uri: edit/main/docs/
+
+theme:
+  name: material
+  features:
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - navigation.footer
+    - toc.follow
+    - search.highlight
+    - content.action.edit
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: deep orange
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: deep orange
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+  icon:
+    logo: material/rocket-launch
+
+nav:
+  - Overview: index.md
+  - Course Plan:
+      - "Phase 1: Foundations": phases/phase-1-foundations.md
+      - "Phase 2: Machine Learning": phases/phase-2-machine-learning.md
+      - "Phase 3: Deep Learning": phases/phase-3-deep-learning.md
+      - "Phase 4: Other Models and Topics": phases/phase-4-specializations.md
+      - "Phase 5: Showcase": phases/phase-5-showcase.md
+  - Assessment: assessment.md
+  - Projects: projects.md
+  - Resources: resources.md
+  - Open Questions: open-questions.md
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
