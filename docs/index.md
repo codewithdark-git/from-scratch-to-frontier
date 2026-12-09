@@ -2,8 +2,8 @@
 
 **An on-campus course in AI/ML engineering and research, from first principles to frontier models.**
 
-**Format:** On-campus · 14 weeks · 3–4 credit hours per week
-**Status:** Draft v0.2. The plan will be refined as the course takes shape.
+- **Format:** On-campus · 14 weeks · 3–4 credit hours per week
+- **Status:** Draft v0.2. The plan will be refined as the course takes shape.
 
 ---
 
