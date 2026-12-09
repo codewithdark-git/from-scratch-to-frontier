@@ -4,6 +4,11 @@ site_url: https://codewithdark-git.github.io/from-scratch-to-frontier/
 repo_url: https://github.com/codewithdark-git/from-scratch-to-frontier
 repo_name: from-scratch-to-frontier
 edit_uri: edit/main/docs/
+copyright: >
+  Course content licensed under
+  <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>
+  · Code licensed under
+  <a href="https://github.com/codewithdark-git/from-scratch-to-frontier/blob/main/LICENSE">MIT</a>
 
 theme:
   name: material

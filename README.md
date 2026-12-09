@@ -38,3 +38,8 @@ mkdocs serve
 ```
 
 Then open http://127.0.0.1:8000.
+
+## License
+
+- **Course content** (text, slides, notes, figures): [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE-CONTENT). You may share and adapt it, including commercially, as long as you give credit.
+- **Code** (labs, notebooks, scripts, examples): [MIT License](LICENSE).

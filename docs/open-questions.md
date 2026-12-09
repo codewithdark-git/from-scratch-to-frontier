@@ -9,4 +9,3 @@ Decisions still to make as the plan is refined:
 5. **Custom LLM focus:** should Week 11 target a specific language or domain corpus, such as a local language or university documents?
 6. **Exams:** keep the course purely project-based, or add a short theory quiz after Phase 2?
 7. **APIs:** which hosted model providers can students use (for example in the Agentic AI module), and who pays for API credits?
-8. **License:** which license should cover the course materials (for example CC BY 4.0 for content and MIT for code)?
